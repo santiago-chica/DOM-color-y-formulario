@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Encuesta</h1>
+    Porfavor diligencie los siguientes datos
+    <form action="post" id="formulario">
+        <div>
+            <label for="first_name">Nombre</label>
+            <input type="text" name="first_name" id="" required>
+        </div>
+        <div>
+            <label for="last_name">Apellido</label>
+            <input type="text" name="last_name" id="" required>
+        </div>
+        <div>
+            <label for="gender">Género</label>
+            <input type="radio" name="gender" id="" value="masculino" required>
+            Masculino
+            <input type="radio" name="gender" id="" value="femenino" required>
+            Femenino
+            <input type="radio" name="gender" id="" value="otro" required>
+            Otro
+        </div>
+        <div>
+            <label for="phone">Teléfono</label>
+            <input type="tel" name="phone" id="" required>
+        </div>
+        <div>
+            <label for="terms">¿Acepta compartirnos sus datos?</label>
+            <input type="checkbox" name="terms" id="" required>
+        </div>
+        <div>
+            <input type="reset" value="Reiniciar">
+            <input type="submit" value="Ingresar" id="submitButton">
+        </div>
+
+    </form>
+
+    <script src="js/form.js"></script>
+</body>
+</html>
